@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | まるねこ</title>
+  <meta name="description" content="「まるねこ - 着せ替え & 集中タイマー」のプライバシーポリシーです。">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <!--
+    このページの記載は、ゲーム本体のリポジトリの docs/store-privacy-declaration.md
+    （App Store の App のプライバシー / Google Play のデータ セーフティの回答）と同じ調査結果から起こしている。
+    どちらかを変えたら、もう片方も直す。
+    「要法的確認」の印は、法的な確認が済んだら直して消す。「実装待ち」の印は、審査に出すビルドの動きと照合してから消す
+    （一覧は同じファイルの 5 章）。
+  -->
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/maruneko/"><img src="/assets/maruneko-icon.png" alt="">まるねこ</a>
+      <nav>
+        <a href="/maruneko/support/">サポート</a>
+        <a href="/maruneko/privacy/">プライバシーポリシー</a>
+        <a href="/maruneko/terms/">利用規約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">制定日：2026年12月6日　／　<a href="#english">English</a></p>
+
+    <p>TeamHemuichi（以下「運営者」）は、iPhone・iPad・Android 向けのアプリ「まるねこ - 着せ替え &amp; 集中タイマー」（以下「本アプリ」）で扱う利用者の情報について、このプライバシーポリシーを定めます。</p>
+
+    <div class="note">
+      <strong>要点</strong>
+      <ul>
+        <li>アカウント登録はありません。氏名・メールアドレス・電話番号・写真・連絡先・正確な位置情報は取得しません。</li>
+        <li>タイマーの記録や持ち物は、お使いの端末の中にだけ保存します。</li>
+        <li>広告の配信、利用状況の分析、不具合の診断のため、Unity のサービスへ端末の識別子や利用状況などの情報が送信されます（<a href="#external">3 章</a>）。</li>
+        <li>利用状況の分析は、同意した場合だけ行います。あとからメニューで止められます（<a href="#choices">4 章</a>）。</li>
+      </ul>
+    </div>
+
+    <h2 id="operator">1. 運営者</h2>
+    <ul>
+      <li>運営者：TeamHemuichi（個人で運営しています）</li>
+      <li>連絡先：<a href="mailto:maruneko.timer@gmail.com">maruneko.timer@gmail.com</a></li>
+      <li>運営者の氏名と住所は、お問い合わせいただければ遅滞なくお知らせします。</li>
+    </ul>
+    <!-- 要法的確認 L1: 個人の運営者が屋号だけを掲げ、氏名・住所を「求めに応じて遅滞なく回答」とする扱いで、個人情報保護法 32 条 1 項を満たすか -->
+
+    <h2 id="device">2. 端末の中にだけ保存する情報</h2>
+    <p>次の情報は端末の中に保存し、運営者は受け取りません。本アプリを削除すると消えます。</p>
+    <ul>
+      <li>タイマーの記録（日ごとの集中時間）と設定</li>
+      <li>毛糸の数、持っている服・家具、部屋の配置、着ている服</li>
+      <li>サウンドなどの設定、チュートリアルを見たかどうか</li>
+    </ul>
+
+    <h2 id="external">3. 外部のサービスへ送信される情報</h2>
+    <p>本アプリには、Unity Technologies（Unity Software Inc. とそのグループ会社。以下「Unity」）が提供する SDK（アプリに組み込むプログラム）が入っています。これらの SDK は、次の情報を利用者の端末から Unity のサーバーへ直接送信します。運営者のサーバーは経由しません。</p>
+    <!-- 要法的確認 L3: 電気通信事業法の外部送信規律（27 条の 12）が本アプリに適用されるか。適用される場合、この章で公表事項（送信される情報・送信先・利用目的）を満たすか -->
+
+    <h3 id="ads">3-1. 広告の配信（Unity LevelPlay、Unity Ads）</h3>
+    <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><th>送信先</th><td>Unity（Unity LevelPlay、Unity Ads）</td></tr>
+          <tr>
+            <th>送信される情報</th>
+            <td>
+              <ul>
+                <li>広告 ID（iPhone / iPad の IDFA はトラッキングを許可した場合だけ。Android の広告 ID）と、アプリ・端末ごとの識別子</li>
+                <li>端末とアプリの情報（機種、OS、言語、画面サイズ、通信の種類など）</li>
+                <li>IP アドレスと、そこから推定されるおおよその地域（国など）</li>
+                <li>広告の表示・視聴・タップの記録と、アプリの利用時間</li>
+                <li>SDK の動作状況（初期化にかかった時間、電力の使用量など）</li>
+                <li>広告を報告する機能を使った場合は、その報告の内容</li>
+              </ul>
+            </td>
+          </tr>
+          <tr><th>利用目的</th><td>広告の配信（利用者の興味や関心に合わせた広告を含みます）、広告の効果の測定、不正の防止とセキュリティの確保、法令の遵守、SDK の分析と改善</td></tr>
+          <tr><th>取り扱い</th><td>Unity が自らの責任で管理します。Unity は広告を配信するため、これらの情報を、広告の入札に参加する広告事業者（Unity のプライバシーポリシーに掲載されている事業者）へ提供することがあります。</td></tr>
+          <tr><th>保存期間</th><td>Unity のプライバシーポリシーの定めによります。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="analytics">3-2. 利用状況の分析（Unity Analytics）</h3>
+    <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><th>送信先</th><td>Unity（Unity Analytics）</td></tr>
+          <tr>
+            <th>送信される情報</th>
+            <td>
+              <ul>
+                <li>Unity が発行するインストール ID と、端末ごとの識別子（iPhone / iPad では IDFV）</li>
+                <li>端末とアプリの情報（機種、OS のバージョン、言語と地域の設定、CPU・GPU・メモリ・画面の情報、電池の残量、音量、アプリのバージョンなど）</li>
+                <li>IP アドレス（国や地域の推定に使われます）</li>
+                <li>起動・終了・利用時間などの記録</li>
+                <li>アプリ内の操作の記録：チュートリアルの完了、タイマーの完了（設定した集中・休憩の時間とセット数、集中した時間、もらった毛糸の数、1 日の上限に達したか）、ショップでの交換（交換したアイテムと毛糸の数）、リワード広告の視聴結果</li>
+                <li>SDK の動作状況（パフォーマンスや診断の情報）</li>
+              </ul>
+            </td>
+          </tr>
+          <tr><th>利用目的</th><td>利用状況の把握、機能の改善、不具合の調査</td></tr>
+          <tr><th>取り扱い</th><td>運営者の委託を受けて、Unity が運営者の指示に従って取り扱います。</td></tr>
+          <tr><th>同意</th><td>初回の起動時に確認し、同意した場合だけ送信します。あとからメニューでいつでも止められます（<a href="#choices">4 章</a>）。</td></tr>
+          <tr><th>保存期間</th><td>13 か月（Unity Analytics の既定の期間）。過ぎたものは削除されます。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- 実装待ち: 初回起動時の同意と、メニューで送信を止めるトグル（別のセッションが実装中）。審査に出すビルドで、実装の動き（同意前は送信しない・オフで止まる）とこの記載を照合する -->
+
+    <h3 id="diagnostics">3-3. 不具合の診断（Unity Diagnostics）</h3>
+    <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><th>送信先</th><td>Unity（Unity のゲームエンジンに含まれる診断の機能）</td></tr>
+          <tr>
+            <th>送信される情報</th>
+            <td>
+              <ul>
+                <li>アプリが異常終了したときや応答しなくなったときの記録（クラッシュログ）と、エラーの記録</li>
+                <li>動作状況の記録（パフォーマンスの情報）</li>
+                <li>端末とアプリの構成情報（機種、OS、アプリのバージョンなど）</li>
+                <li>これらを結び付けるインストール ID</li>
+              </ul>
+            </td>
+          </tr>
+          <tr><th>利用目的</th><td>不具合の検出・調査・修正と、安定した動作の確保</td></tr>
+          <tr><th>取り扱い</th><td>運営者の委託を受けて、Unity が運営者の指示に従って取り扱います。</td></tr>
+          <tr><th>同意</th><td>本アプリを安定して動かすために必要な送信のため、アプリの中で個別に止めることはできません。</td></tr>
+          <tr><th>保存期間</th><td>90 日（既定の期間）。過ぎたものは削除されます。</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 id="linked">3-4. 識別子との結び付きとトラッキング</h3>
+    <p>3-1〜3-3 の情報には、氏名やメールアドレスのように、それだけで利用者を特定できる情報は含まれません。ただし識別子と結び付けて記録されるため、App Store のプライバシー表示では、利用者に紐付けられるデータとして申告しています。</p>
+    <p>iPhone / iPad でトラッキングを許可した場合、広告 ID（IDFA）が Unity に提供され、他社のアプリやウェブサイトで集められた情報と組み合わせて、広告の配信や効果の測定に使われることがあります。App Store のプライバシー表示では、デバイス ID をトラッキングに使用されるデータとして申告しています。Android の広告 ID も、広告の配信や効果の測定に使われます。</p>
+    <p>本アプリに課金の機能はありません。App Store と Google Play のプライバシー表示では、SDK の提供者の案内に沿って「購入履歴」を申告していますが、本アプリの中で購入に関する情報は発生しません。</p>
+
+    <h3 id="transfer">3-5. 外国での取り扱いと、送信先での保護</h3>
+    <p>Unity は米国の企業です。送信された情報は、米国やその他の国にある Unity、そのグループ会社、委託先のサーバーで保存・処理されることがあります。Unity は、日本から国外へ移す個人データについて、個人情報保護法と同等の水準の保護を講じるとしています。</p>
+    <p>運営者は、本ポリシーと同等以上の保護を利用規約やプライバシーポリシーで定めている事業者（Unity）だけを、情報の送信先として利用します。Unity での取り扱いの詳細は、次のページをご覧ください。</p>
+    <!-- 要法的確認 L4: App Store 審査ガイドライン 5.1.1(i) の「第三者が同等の保護を提供することの確認」として、Unity の規約・プライバシーポリシーを根拠にこう書いてよいか -->
+    <!-- 要法的確認 L2: 広告 SDK が送る広告 ID などを Unity が個人データとして取得すると想定される場合に、運営者に個人関連情報の第三者提供（個人情報保護法 31 条）の確認義務がかかるか -->
+    <ul>
+      <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player and App User Privacy Policy</a>（アプリ利用者向け）</li>
+      <li><a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity Privacy Policy</a></li>
+    </ul>
+
+    <h2 id="choices">4. 利用者が選べること</h2>
+
+    <h3>利用状況の分析を止める</h3>
+    <p>初回の起動時に、利用状況の分析（3-2）への送信に同意するかを確認します。同意しなくても、本アプリのすべての機能を利用できます。あとから、ホーム画面右上のメニューで、いつでも送信を止めたり再開したりできます。止める前に送信された情報は、保存期間が過ぎると削除されます。</p>
+    <!-- 実装待ち: 3-2 と同じ。トグルをオフにしたときに送信済みのデータの削除も Unity に依頼する実装（RequestDataDeletion）を入れたら、この段落と 5 章を直す -->
+
+    <h3>トラッキングを許可しない（iPhone / iPad）</h3>
+    <p>初回の起動時に、トラッキングを許可するかを確認する画面が表示されます。許可しない場合、広告 ID（IDFA）は Unity に提供されません。あとから「設定」＞「プライバシーとセキュリティ」＞「トラッキング」（iOS 15 では「設定」＞「プライバシー」＞「トラッキング」）で変更できます。</p>
+
+    <h3>広告 ID をリセット・削除する（Android）</h3>
+    <p>「設定」＞「Google」＞「広告」（機種により「設定」＞「プライバシー」＞「広告」）で、広告 ID のリセットや削除ができます。</p>
+    <p>トラッキングを許可しない場合や広告 ID を削除した場合も、本アプリのすべての機能を利用でき、広告は表示されます。表示される広告が、興味や関心に合わないものになることがあります。</p>
+
+    <h3>広告のデータについて Unity に求める</h3>
+    <p>Unity が管理する広告のデータ（3-1）について、開示や削除、興味や関心に合わせた広告の停止を、Unity に求めることができます。方法は Unity のプライバシーポリシーに記載されています（日本にお住まいの方の窓口：<a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>）。広告の中に表示されるプライバシーのアイコンから、興味や関心に合わせた広告を止められる場合もあります。</p>
+
+    <h3>端末の中のデータを消す</h3>
+    <p>本アプリを削除すると、端末の中のデータ（2 章）は消えます。</p>
+
+    <h2 id="requests">5. 開示・削除などのご請求</h2>
+    <ul>
+      <li><strong>利用状況の分析と不具合の診断の情報（3-2、3-3）</strong>：インストール ID などの識別子とだけ結び付いていて、運営者は、氏名やメールアドレスから特定の利用者の情報を探し出すことができません。このため、個別の開示や削除のご請求にはお応えできないことがあります。送信を止めるには 4 章の方法をお使いください。保存期間を過ぎた情報は削除されます。</li>
+      <li><strong>広告のデータ（3-1）</strong>：Unity に直接お求めください（4 章）。</li>
+      <li><strong>お問い合わせで受け取った情報</strong>：6 章をご覧ください。</li>
+    </ul>
+    <!-- 要法的確認 L7: インストール ID に結び付いた分析・診断のデータが運営者にとって保有個人データに当たるか。当たる場合、「お応えできないことがある」という書き方で足りるか -->
+
+    <h2 id="inquiry">6. お問い合わせで受け取る情報</h2>
+    <p>メールでお問い合わせいただいた場合、メールアドレス、お名前（書いていただいた場合）、お問い合わせの内容、端末やアプリの情報（書いていただいた場合）を受け取ります。</p>
+    <ul>
+      <li>利用目的：お問い合わせへの回答、不具合の調査・本アプリの改善、不適切な広告のご報告への対応（広告の配信元へは広告の内容だけを伝え、お名前やメールアドレスは伝えません）</li>
+      <li>第三者への提供：法令に基づく場合を除き、ご本人の同意なく第三者に提供しません。</li>
+      <li>保管：Google LLC（米国）が提供する Gmail で受信・保管します。</li>
+      <li>保管期間：対応に必要な期間だけ保管し、その後は削除します。</li>
+      <li>安全管理：講じている安全管理の措置は、お問い合わせいただければ遅滞なくお知らせします。</li>
+      <li>ご本人からのご請求：利用目的の通知、開示、訂正・追加・削除、利用の停止・消去、第三者への提供の停止、第三者提供記録の開示のご請求には、ご本人であることを確認したうえで、法令に従って対応します。1 章の連絡先へお送りください。苦情やご相談も同じ連絡先で受け付けます。</li>
+    </ul>
+    <!-- 要法的確認 L5: 個人情報保護法 32 条の公表事項として足りるか。特に、Gmail（米国）で保管することに関する外的環境の把握の書き方と、安全管理措置を「求めに応じて回答」とする扱い。保管期間を具体的に決めるなら書き換える -->
+
+    <h2 id="children">7. お子さまの利用</h2>
+    <p>本アプリは、13 歳未満のお子さまを対象としていません。13 歳未満のお子さまの情報を意図して取得することはありません。未成年の方は、保護者の方の同意を得てから利用してください。</p>
+    <!-- 要法的確認 L6: 年齢の扱い。Google Play のターゲット ユーザーを 13 歳以上（13〜17 歳を含む）にする決定（2026-12-05）と App Store の年齢区分に照らして、この書き方で足りるか。未成年への興味・関心に合わせた広告とトラッキングの扱い、Unity へ年齢の情報を伝える必要の有無も含む -->
+
+    <h2 id="security">8. 安全管理</h2>
+    <p>本アプリと外部のサービスとの通信は、暗号化（HTTPS）されています。端末の中の情報（2 章）は、端末の外へ送信しません。</p>
+
+    <h2 id="changes">9. このポリシーの変更</h2>
+    <p>取り扱う情報や利用するサービスを変えるときは、このページを更新し、ページ上部の日付を改めます。重要な変更は、事前にこのページでお知らせします。法令で同意が必要な変更は、改めて同意をいただきます。</p>
+
+    <h2 id="contact">10. お問い合わせ</h2>
+    <p>このポリシーについてのお問い合わせやご請求は、次の連絡先へお願いします。</p>
+    <p>TeamHemuichi　<a href="mailto:maruneko.timer@gmail.com">maruneko.timer@gmail.com</a></p>
+
+    <h2 id="english">Privacy Policy (English)</h2>
+    <p class="meta">Effective date: December 6, 2026. This is a translation. If it differs from the Japanese version above, the Japanese version prevails.</p>
+    <p>This policy explains how TeamHemuichi ("we") handles information about users of the iPhone, iPad and Android app "Maruneko - Dress-up &amp; Focus Timer" (the "App").</p>
+
+    <h3>Summary</h3>
+    <ul>
+      <li>The App has no account registration. We do not collect your name, email address, phone number, photos, contacts, or precise location.</li>
+      <li>Your timer records and items are stored only on your device.</li>
+      <li>For advertising, usage analytics, and crash diagnostics, device identifiers, usage information, and similar data are sent to services operated by Unity (Section 3).</li>
+      <li>Usage analytics runs only if you consent, and you can turn it off later in the menu (Section 4).</li>
+    </ul>
+
+    <h3>1. Operator</h3>
+    <p>TeamHemuichi, operated by an individual. Contact: <a href="mailto:maruneko.timer@gmail.com">maruneko.timer@gmail.com</a>. We will provide the operator's name and address without delay upon request.</p>
+
+    <h3>2. Information stored only on your device</h3>
+    <p>Timer records (daily focus time) and settings, your yarn balance, owned outfits and furniture, room layout, the outfit your cat is wearing, sound and other settings, and tutorial progress are stored on your device. We do not receive them. They are removed when you delete the App.</p>
+
+    <h3>3. Information sent to third-party services</h3>
+    <p>The App includes SDKs provided by Unity Technologies (Unity Software Inc. and its affiliates, "Unity"). These SDKs send the following information directly from your device to Unity's servers, not through our servers.</p>
+    <p><strong>3-1. Advertising (Unity LevelPlay, Unity Ads)</strong></p>
+    <ul>
+      <li>Information sent: advertising ID (on iPhone / iPad, the IDFA only if you allow tracking; the Android advertising ID) and app- or device-level identifiers; device and app information (model, OS, language, screen size, network type, etc.); IP address and the approximate location (such as country) derived from it; records of ad impressions, views and taps, and app usage time; SDK performance (initialization time, energy use, etc.); and the content of a report if you use the ad reporting feature.</li>
+      <li>Purposes: delivering ads (including ads tailored to your interests), measuring ad performance, preventing fraud and ensuring security, legal compliance, and analyzing and improving the SDK.</li>
+      <li>Handling: Unity manages this information under its own responsibility. To deliver ads, Unity may provide it to advertising companies that bid for ads (listed in Unity's privacy policy).</li>
+      <li>Retention: as set out in Unity's privacy policy.</li>
+    </ul>
+    <p><strong>3-2. Usage analytics (Unity Analytics)</strong></p>
+    <ul>
+      <li>Information sent: an installation ID issued by Unity and a device-level identifier (the IDFV on iPhone / iPad); device and app information (model, OS version, language and region settings, CPU, GPU, memory and screen information, battery level, volume, app version, etc.); IP address (used to estimate country or region); records of launches, exits and usage time; in-app events: tutorial completion, completed timer sessions (focus and break lengths and number of sets you set, time focused, yarn earned, whether the daily limit was reached), shop exchanges (the item and the amount of yarn), and results of rewarded ads; and SDK performance and diagnostic information.</li>
+      <li>Purposes: understanding how the App is used, improving features, and investigating problems.</li>
+      <li>Handling: Unity processes this information on our behalf and under our instructions.</li>
+      <li>Consent: we ask on first launch and send this information only if you agree. You can turn it off at any time in the menu (Section 4).</li>
+      <li>Retention: 13 months (the Unity Analytics default), after which it is deleted.</li>
+    </ul>
+    <p><strong>3-3. Crash diagnostics (Unity Diagnostics)</strong></p>
+    <ul>
+      <li>Information sent: records of crashes and freezes (crash logs) and error records; performance records; device and app configuration (model, OS, app version, etc.); and an installation ID that links them.</li>
+      <li>Purposes: detecting, investigating and fixing problems, and keeping the App stable.</li>
+      <li>Handling: Unity processes this information on our behalf and under our instructions.</li>
+      <li>Consent: this is needed for the App to run reliably, so it cannot be turned off individually in the App.</li>
+      <li>Retention: 90 days (the default), after which it is deleted.</li>
+    </ul>
+    <p><strong>3-4. Identifiers and tracking.</strong> The information in 3-1 to 3-3 does not include information that identifies you on its own, such as your name or email address. Because it is recorded together with identifiers, the App Store privacy details list it as "Data Linked to You". If you allow tracking on iPhone / iPad, the IDFA is provided to Unity and may be combined with information collected from other companies' apps and websites to deliver and measure ads; the App Store privacy details therefore list Device ID as "Data Used to Track You". The Android advertising ID is also used to deliver and measure ads. The App has no purchases. The App Store and Google Play privacy details list "purchase history" because the SDK provider's guidance includes it, but no purchase information is generated in the App.</p>
+    <p><strong>3-5. Transfers and protection.</strong> Unity is a U.S. company. The information may be stored and processed on servers of Unity, its affiliates, and its service providers in the United States and other countries. Unity states that it protects personal data transferred out of Japan at a level equivalent to the Act on the Protection of Personal Information. We use only recipients (Unity) whose terms or privacy policies provide protection equal to or greater than this policy. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player and App User Privacy Policy</a> and the <a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity Privacy Policy</a> for details.</p>
+
+    <h3>4. Your choices</h3>
+    <ul>
+      <li><strong>Turning off usage analytics</strong>: On first launch, we ask whether you agree to send information for usage analytics (3-2). All features remain available if you decline. You can stop or resume sending at any time from the menu at the top right of the home screen. Information sent before you turned it off is deleted when its retention period ends.</li>
+      <li><strong>Declining tracking (iPhone / iPad)</strong>: The App asks for permission to track on first launch. If you decline, the IDFA is not provided to Unity. You can change this in Settings &gt; Privacy &amp; Security &gt; Tracking (on iOS 15, Settings &gt; Privacy &gt; Tracking).</li>
+      <li><strong>Resetting or deleting your advertising ID (Android)</strong>: Settings &gt; Google &gt; Ads (or Settings &gt; Privacy &gt; Ads, depending on the device).</li>
+      <li>If you decline tracking or delete your advertising ID, all features remain available and ads are still shown, but they may be less relevant to your interests.</li>
+      <li><strong>Advertising data held by Unity</strong>: You can ask Unity for access to or deletion of the advertising data it manages (3-1), or to stop ads tailored to your interests, as described in Unity's privacy policy (contact for residents of Japan: <a href="mailto:DPO@unity3d.com">DPO@unity3d.com</a>). You may also be able to stop interest-based ads from the privacy icon shown in an ad.</li>
+      <li><strong>Data on your device</strong>: Deleting the App removes the data described in Section 2.</li>
+    </ul>
+
+    <h3>5. Requests for access or deletion</h3>
+    <ul>
+      <li><strong>Analytics and diagnostics data (3-2, 3-3)</strong>: This data is linked only to identifiers such as the installation ID, and we cannot find a particular user's data from a name or email address. We may therefore be unable to respond to individual requests for access or deletion. To stop sending, use the options in Section 4. Data is deleted when its retention period ends.</li>
+      <li><strong>Advertising data (3-1)</strong>: Please contact Unity directly (Section 4).</li>
+      <li><strong>Information from inquiries</strong>: See Section 6.</li>
+    </ul>
+
+    <h3>6. Information from inquiries</h3>
+    <p>If you contact us by email, we receive your email address, your name (if you include it), the content of your inquiry, and device or app information (if you include it). We use it only to reply to you, investigate problems, improve the App, and handle reports of inappropriate ads (we pass only the content of the ad to the ad provider, not your name or email address). We do not provide it to third parties without your consent except as required by law. Emails are received and stored in Gmail, provided by Google LLC (United States). We keep them only as long as needed to handle your inquiry and then delete them. We will describe our security measures without delay upon request. We will respond, in accordance with the law and after confirming your identity, to requests to notify you of the purposes of use, to disclose, correct, add to or delete, to stop using or erase, or to stop providing to third parties the information we received, or to disclose records of provision to third parties. Please send requests and complaints to the contact in Section 1.</p>
+
+    <h3>7. Children</h3>
+    <p>The App is not directed to children under 13, and we do not knowingly collect information from them. Minors should obtain a parent's or guardian's consent before using the App.</p>
+
+    <h3>8. Security</h3>
+    <p>Communication between the App and third-party services is encrypted (HTTPS). Information stored on your device (Section 2) is not sent off the device.</p>
+
+    <h3>9. Changes</h3>
+    <p>When we change the information we handle or the services we use, we will update this page and its date. We will announce important changes on this page in advance, and ask for your consent again where the law requires it.</p>
+
+    <h3>10. Contact</h3>
+    <p>TeamHemuichi — <a href="mailto:maruneko.timer@gmail.com">maruneko.timer@gmail.com</a></p>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">&copy; 2026 TeamHemuichi</div>
+  </footer>
+</body>
+</html>
